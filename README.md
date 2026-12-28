@@ -26,6 +26,8 @@ The things you would usually add with extensions or extra programs, such as ad b
 
 | Feature | What it does |
 |---|---|
+| **Tabs** | Each tab shows the logo of its site, and Veyl's own pages have icons in your profile's accent colour. Sleeping tabs are greyed. When many are open they shrink to their icons, then the strip scrolls. |
+| **Animations** | A short one when you open a new tab, and the page slides in when you move to another tab. Each can be turned off in Settings, Tabs, and both are off when Windows animations are off. |
 | **Ad and tracker blocking** | Built in and on by default, with a switch for each site. Popups are blocked too. |
 | **Memory Saver** | Puts inactive tabs to sleep and wakes them when you return, with Back and Forward as you left them. In one measurement, three tabs of about 80 MB each went from 539 MB to 237 MB in total. |
 | **Passwords** | A vault encrypted with your Windows account, with autofill and CSV import and export. Windows Hello confirms it is you before a password is shown, copied or exported. |
