@@ -12,12 +12,9 @@
 
 <p align="center">Windows 10 and 11 &nbsp;·&nbsp; about 5.5 MB installer</p>
 
-<!--
-  SCREENSHOT 1: main window. Save it as assets/screenshot-browser.png and remove these comment marks.
 <p align="center">
-  <img src="assets/screenshot-browser.png" alt="The Veyl window with a page open" width="860">
+  <img src="assets/screenshot-browser.png" alt="The Veyl window showing the new tab page" width="860">
 </p>
--->
 
 ## Why Veyl
 
@@ -30,12 +27,15 @@ The things you would usually add with extensions or extra programs, such as ad b
 | Feature | What it does |
 |---|---|
 | **Ad and tracker blocking** | Built in and on by default, with a switch for each site. Popups are blocked too. |
-| **Memory Saver** | Puts inactive tabs to sleep and wakes them when you return. In one measurement, three tabs of about 80 MB each went from 539 MB to 237 MB in total. |
+| **Memory Saver** | Puts inactive tabs to sleep and wakes them when you return, with Back and Forward as you left them. In one measurement, three tabs of about 80 MB each went from 539 MB to 237 MB in total. |
 | **Passwords** | A vault encrypted with your Windows account, with autofill and CSV import and export. Windows Hello confirms it is you before a password is shown, copied or exported. |
 | **Bookmarks** | Add or remove a page with the star in the address bar. |
 | **Moving in** | Imports bookmarks, history and quick links from Chrome, Edge, Brave and Firefox. |
 | **Private sites** | Mark a site as private and it opens in a private session that is left out of your history. |
 | **Session restore** | Can reopen your tabs the next time you start. |
+| **Profiles** | Separate profiles, each with its own history, cookies, settings and open tabs. Choose a name, avatar and accent colour for each. |
+| **Achievements** | 40 achievements. Some unlock frames, banners, colours and titles for your profile. Counted and kept only on your PC, and you can switch them off. |
+| **Settings** | One page with search, including keyboard shortcuts you can change. |
 | **Updates** | Veyl updates itself. |
 
 ### Downloads
@@ -46,15 +46,13 @@ The things you would usually add with extensions or extra programs, such as ad b
 | **Control** | Pause and resume, a queue, speed limits, a scheduler and checksum verification. |
 | **Video** | A Download button on video players with a quality menu. HLS and DASH streams can be saved. |
 | **Torrents** | Magnet links and .torrent files open directly in the browser. |
+| **Shortcut** | Ctrl+J opens the downloads page. |
 
 Please download only what you have the right to download.
 
-<!--
-  SCREENSHOT 2: downloads page. Save it as assets/screenshot-downloads.png and remove these comment marks.
 <p align="center">
   <img src="assets/screenshot-downloads.png" alt="The Veyl downloads page" width="860">
 </p>
--->
 
 ## Requirements
 
@@ -71,22 +69,28 @@ To remove it, uninstall Veyl from the Windows list of installed apps. You can ch
 
 ## Updates
 
-Veyl updates itself. New versions are published on the [releases page](https://github.com/PourquoiPasMoi/veyl-browser/releases) of this repository.
+Veyl updates itself. It looks for a new version shortly after it starts and then every six hours, checks its signature, downloads it and installs it the next time it starts.
+
+You can turn automatic updating off in Settings, About. Veyl then still checks and tells you about a new version, but downloads nothing until you press **Update**.
+
+New versions are published on the [releases page](https://github.com/PourquoiPasMoi/veyl-browser/releases) of this repository. Version 0.13.0 and older cannot update themselves: download and run the latest installer once. Your data stays.
 
 ## Privacy
 
-Veyl has no telemetry, no account and no sync service. Your history, bookmarks, settings and passwords are stored on your PC.
+Veyl has no telemetry, no account and no sync service. Your history, bookmarks, settings, passwords and achievements are stored on your PC. Nothing from private sites or tabs is counted towards achievements.
 
 Apart from the pages you open, this is what goes over the network:
 
 | What | When | How to stop it |
 |---|---|---|
-| Filter lists from `easylist.to` | When the saved copy is more than a few days old | |
-| Search suggestions from your search engine (DuckDuckGo by default) | While you type words in the address bar | Turn off search suggestions in Settings |
-| Update check against this repository on GitHub | To find new versions | |
+| Filter lists from `easylist.to` | Only while the ad blocker is on, when there is no saved copy or it is more than four days old, or when you press Update now | Turn off ad blocking |
+| Search suggestions from your search engine (DuckDuckGo by default) | While you type words in the address bar. Not for web addresses or your private sites | Turn off search suggestions in Settings |
+| Update check against this repository on GitHub | Shortly after start and every six hours, even when automatic updating is off | |
 | Torrent traffic, including peers and trackers. Your IP address is visible to them | Only while a torrent is running | Pause or remove the torrent |
 
-Two things to know about the page engine. WebView2 is a Microsoft component with its own data handling, covered by Microsoft's privacy terms. Veyl turns off its SmartScreen check, so it will not warn you about known dangerous sites.
+Two things to know about the page engine. WebView2 is a Microsoft component with its own data handling, covered by Microsoft's privacy terms. Its SmartScreen check is off unless you turn it on, so by default Veyl will not warn you about known dangerous sites.
+
+You can turn it on in Settings, Privacy. Microsoft then checks the pages you open, and files the web view downloads itself, against its list of harmful ones, which sends their addresses to Microsoft, private sites included. Files fetched by Veyl's download manager are not checked. The setting applies to all profiles, and turning it on takes effect after a restart.
 
 ## FAQ
 
