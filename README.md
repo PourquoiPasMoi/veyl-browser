@@ -27,7 +27,7 @@ The things you would usually add with extensions or extra programs, such as ad b
 
 ## Features
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Ad and tracker blocking** | Built in and on by default, with a switch for each site. Popups are blocked too. |
 | **Memory Saver** | Puts inactive tabs to sleep and wakes them when you return. In one measurement, three tabs of about 80 MB each went from 539 MB to 237 MB in total. |
@@ -40,7 +40,7 @@ The things you would usually add with extensions or extra programs, such as ad b
 
 ### Downloads
 
-| | |
+| Downloads | What you get |
 |---|---|
 | **Faster transfers** | Files are split into segments and fetched over several connections. |
 | **Control** | Pause and resume, a queue, speed limits, a scheduler and checksum verification. |
