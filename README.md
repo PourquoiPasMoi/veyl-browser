@@ -10,7 +10,7 @@
   <a href="https://github.com/PourquoiPasMoi/veyl-browser/releases/latest"><b>Download Veyl for Windows</b></a>
 </p>
 
-<p align="center">Windows 10 and 11 &nbsp;·&nbsp; about 5.5 MB installer</p>
+<p align="center">Windows 10 and 11 &nbsp;·&nbsp; about 6.5 MB installer</p>
 
 <p align="center">
   <img src="assets/screenshot-browser.png" alt="The Veyl window showing the new tab page" width="860">
@@ -38,6 +38,7 @@ The things you would usually add with extensions or extra programs, such as ad b
 | **Profiles** | Separate profiles, each with its own history, cookies, settings and open tabs. Choose a name, avatar and accent colour for each. |
 | **Achievements** | 40 achievements. Some unlock frames, banners, colours and titles for your profile. Counted and kept only on your PC, and you can switch them off. |
 | **Settings** | One page with search, including keyboard shortcuts you can change. |
+| **AI agent control** | Programs that speak MCP can work in Veyl, in tabs you can see or in hidden ones. Off until you turn it on. [More below](#ai-agent-control-mcp). |
 | **Updates** | Veyl updates itself. |
 
 ### Downloads
@@ -55,6 +56,29 @@ Please download only what you have the right to download.
 <p align="center">
   <img src="assets/screenshot-downloads.png" alt="The Veyl downloads page" width="860">
 </p>
+
+### AI agent control (MCP)
+
+Veyl has an MCP server built in. An AI agent that speaks MCP can open pages, read them, click, type and take pictures directly in Veyl.
+
+1. In Settings, AI agents, turn on **Let AI agents use Veyl**.
+2. Press **Copy setup command** and run it once in a terminal. For Claude Code it looks like this, with your own user name in the path:
+
+```
+claude mcp add --scope user veyl -- "C:\Users\YOU\AppData\Local\Programs\Veyl\veyl.exe" --mcp
+```
+
+Other MCP programs start `veyl.exe` with the argument `--mcp`. Add `--headless` to let the agent work in hidden tabs, or `--agent-profile` for hidden tabs in an empty profile without your logins.
+
+| Agents | What applies |
+|---|---|
+| **Tabs** | An agent uses only the tabs it opens and the ones you hand over with a right click. They are marked and have a Stop button. |
+| **Your logins** | Agents work with the sites you are signed in to, unless they use the empty profile. |
+| **Saved passwords** | Agents cannot read them. If you allow it, an agent can ask Veyl to sign in with a saved login. Veyl asks you every time and fills it in itself. |
+| **JavaScript** | Agents can run scripts in the pages they work in and read what the page's own scripts can, including cookies that are not marked HttpOnly. You can turn this off. |
+| **Off limits** | Veyl's settings, its password page and its other pages. |
+
+What an agent reads in a page goes to the program that runs it, so turn this on only for programs you trust.
 
 ## Requirements
 
