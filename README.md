@@ -30,6 +30,9 @@ The things you would usually add with extensions or extra programs, such as ad b
 | **Animations** | A short one when you open a new tab, and the page slides in when you move to another tab. Each can be turned off in Settings, Tabs, and both are off when Windows animations are off. |
 | **Ad and tracker blocking** | Built in and on by default, with a switch for each site. Popups are blocked too. |
 | **Memory Saver** | Puts inactive tabs to sleep and wakes them when you return, with Back and Forward as you left them. In one measurement, three tabs of about 80 MB each went from 539 MB to 237 MB in total. |
+| **Site rules** | Right-click a tab to choose when that site may sleep, or that it never does. |
+| **Start page shortcuts** | Show them as names or as one-colour site icons, and drag them into order. |
+| **Prompts** | Permissions, sign-in boxes, certificate warnings, page messages, the right-click menu and find on page are Veyl's own. Your site permissions are listed in Settings. |
 | **Passwords** | A vault encrypted with your Windows account, with autofill and CSV import and export. Windows Hello confirms it is you before a password is shown, copied or exported. |
 | **Bookmarks** | Add or remove a page with the star in the address bar. |
 | **Moving in** | Imports bookmarks, history and quick links from Chrome, Edge, Brave and Firefox. |
@@ -50,6 +53,9 @@ The things you would usually add with extensions or extra programs, such as ad b
 | **Video** | A Download button on video players with a quality menu. HLS and DASH streams can be saved. |
 | **Torrents** | Magnet links and .torrent files open directly in the browser. |
 | **Shortcut** | Ctrl+J opens the downloads page. |
+| **Toolbar button** | Shows progress and opens a panel with your latest downloads. |
+| **Drag out** | Drag finished downloads to the desktop, a folder, an e-mail or an upload area. |
+| **Several at once** | Pick several downloads to drag, resume, stop or delete them together. |
 
 Please download only what you have the right to download.
 
